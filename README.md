@@ -2,7 +2,7 @@
 
 **Michael Ansah | My first data analytics portfolio project**
 
-This is my first data analytics portfolio project, built as a learning experience to turn transaction data into useful, understandable financial visuals. I used Python, Pandas, Excel, HTML, CSS and JavaScript, with AI-assisted development, to practice the workflow from extracting and validating transaction data to analyzing, visualizing and testing the results.
+This is my first data analytics portfolio project, built as a learning experience to turn transaction data into useful, understandable financial visuals. I used Python, Pandas, Excel, HTML, CSS and JavaScript to practice the workflow from extracting and validating transaction data to analyzing, visualizing and testing the results.
 ## Live Demo
 
 [Explore the Interactive Dashboard](https://kingbruce20.github.io/budget-expense-analytics/)
